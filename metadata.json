@@ -1,0 +1,6 @@
+{
+  "name": "LMS Sidebar & Header",
+  "description": "Google Classroom inspired header and sidebar layout for LMS built with Svelte, Tailwind CSS, and Vite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
